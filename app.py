@@ -10,7 +10,7 @@ st.title("🏭 Motor Temperature Diagnostics")
 st.write("Enter the morning temperature readings below to check component health.")
 
 # --- YOUR DATA LOADING AND SAMPLING CODE ---
-df = pd.read_csv('Raw data.csv')
+df = pd.read_csv('./input/Raw data.csv')
 coolant = df['coolant'].to_numpy()
 stator_winding = df['stator_winding'].to_numpy()
 ambient = df['ambient'].to_numpy()
