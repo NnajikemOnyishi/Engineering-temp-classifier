@@ -15,6 +15,7 @@ Built using raw sensor data from an engineering firm, this project can serve as 
    - **Optimal** 🟢
    - **Check** (needs attention) 🟡
    - **Critical** 🔴
+   h
 
 ## How to Run
 
